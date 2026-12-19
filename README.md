@@ -55,6 +55,27 @@
 
 [ARC-AGI-3 agent](https://github.com/guptaaditya746/arc-agi-3-agent) · [Name That LLM](https://github.com/guptaaditya746/name-that-llm) · [3LC multi-vehicle detection](https://github.com/guptaaditya746/3LC-Multi-Vehicle-detection-Challenge-kaggle)
 
+### <img src="assets/eval.gif" width="36" alt="" /> Recent pushes
+
+<!-- RECENT:START -->
+
+| Repository | Description | Last push (UTC) |
+| :-- | :-- | :-- |
+| [guptaaditya746](https://github.com/guptaaditya746/guptaaditya746) | — | 2026-12-19 |
+| [spark-kafka-rag-pipeline](https://github.com/guptaaditya746/spark-kafka-rag-pipeline) | — | 2026-12-19 |
+| [neetcode-submissions](https://github.com/guptaaditya746/neetcode-submissions) | My NeetCode.io problem submissions | 2026-12-19 |
+| [math-reasoning-detective](https://github.com/guptaaditya746/math-reasoning-detective) | Investigating whether AI reasoning stays reliable when a math problem changes. | 2026-12-12 |
+| [ai-score-predictor](https://github.com/guptaaditya746/ai-score-predictor) | Predict whether an AI will answer a question correctly. | 2026-12-12 |
+
+<!-- RECENT:END -->
+
+### Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/guptaaditya746/guptaaditya746/output/assets/contributions-dark.svg" />
+  <img src="https://raw.githubusercontent.com/guptaaditya746/guptaaditya746/output/assets/contributions-light.svg" width="100%" alt="A violet pixel snake follows my GitHub contribution calendar" />
+</picture>
+
 <!-- Add your links here, e.g.:
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>

@@ -1,0 +1,39 @@
+name: Contribution animation
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: profile-contributions
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Refresh contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          python3 scripts/calendar_svg.py "$RUNNER_TEMP/calendar"
+          if git ls-remote --exit-code origin refs/heads/output >/dev/null; then
+            git fetch --depth=1 origin output
+            git switch -c output FETCH_HEAD
+          else
+            git switch --orphan output
+          fi
+          mkdir -p assets
+          cp "$RUNNER_TEMP/calendar/"*.svg assets/
+          git add assets/contributions-{light,dark}.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update contribution animation"
+            git push origin HEAD:refs/heads/output
+          fi
