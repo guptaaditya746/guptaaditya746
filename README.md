@@ -23,13 +23,13 @@
 
 </td>
 <td width="35%" valign="top" align="center">
-  <img src="assets/dev-desk.svg" width="200" alt="Pixel developer typing at a desk" />
+  <img src="assets/dev-desk.svg" width="200" alt="Midnight researcher in a teal hoodie working beside a home server" />
 </td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="assets/pipeline-run.svg" width="800" alt="Pixel developer collects documents, jumps over Spark, Kafka and Qdrant, and the LLM answers with citations" />
+  <img src="assets/pipeline-run.svg" width="800" alt="GraphRAG demo. A reviewer rejects an unsupported claim about the training split and checks section 3 to verify the test split." />
 </p>
 
 ### Featured projects
@@ -55,7 +55,7 @@
 
 [ARC-AGI-3 agent](https://github.com/guptaaditya746/arc-agi-3-agent) · [Name That LLM](https://github.com/guptaaditya746/name-that-llm) · [3LC multi-vehicle detection](https://github.com/guptaaditya746/3LC-Multi-Vehicle-detection-Challenge-kaggle)
 
-### <img src="assets/eval.gif" width="36" alt="" /> Recent pushes
+### Recent pushes
 
 <!-- RECENT:START -->
 
