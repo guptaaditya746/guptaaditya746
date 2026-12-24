@@ -61,7 +61,7 @@
 
 | Repository | Description | Last push (UTC) |
 | :-- | :-- | :-- |
-| [guptaaditya746](https://github.com/guptaaditya746/guptaaditya746) | — | 2026-12-23 |
+| [guptaaditya746](https://github.com/guptaaditya746/guptaaditya746) | — | 2026-12-24 |
 | [neetcode-submissions](https://github.com/guptaaditya746/neetcode-submissions) | My NeetCode.io problem submissions | 2026-12-20 |
 | [spark-kafka-rag-pipeline](https://github.com/guptaaditya746/spark-kafka-rag-pipeline) | — | 2026-12-20 |
 | [math-reasoning-detective](https://github.com/guptaaditya746/math-reasoning-detective) | Investigating whether AI reasoning stays reliable when a math problem changes. | 2026-12-12 |
