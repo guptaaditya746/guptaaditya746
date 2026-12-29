@@ -55,6 +55,22 @@
 
 [ARC-AGI-3 agent](https://github.com/guptaaditya746/arc-agi-3-agent) · [Name That LLM](https://github.com/guptaaditya746/name-that-llm) · [3LC multi-vehicle detection](https://github.com/guptaaditya746/3LC-Multi-Vehicle-detection-Challenge-kaggle)
 
+### LLM serving, efficiency and ML research (Dec 2026)
+
+Each repo asks one question, fixes the test before measuring, and reports failures too.
+
+| Repo | Question | Result so far |
+| :-- | :-- | :-- |
+| [**modelscope-ai-open-2027**](https://github.com/guptaaditya746/modelscope-ai-open-2027) | Which KV cache policy saves the most recomputation for agent traffic? Entry for ModelScope AI Open 2027, topic 3.2 (SGLang KV cache simulator) | On recorded Mooncake traffic, a +1.2 to +2.7 point gain over LRU vanished after removing 10,938 duplicate requests |
+| [**novartis-progression**](https://github.com/guptaaditya746/novartis-progression) | Kaggle: predict breast cancer progression (survival analysis) | Public score 0.70; tuning and learned blends gave no proven gain |
+| [**parameter-golf-study**](https://github.com/guptaaditya746/parameter-golf-study) | How to spend a fixed byte budget on a small language model | Mixed 4/5/6-bit precision beat uniform bits on 3 of 3 FineWeb seeds at equal size, by a very small margin (pilot) |
+| [**gpu-mode-competitions**](https://github.com/guptaaditya746/gpu-mode-competitions) | Can GPU kernel timings be trusted? | Bias-add dispatch measured across 240 paired runs on an A100 |
+| [**posttrainbench-study**](https://github.com/guptaaditya746/posttrainbench-study) | Which PostTrainBench leaderboard conclusions survive holdouts and resampling? | 432 cells reconciled with the published export |
+| [**gift-eval-ctx**](https://github.com/guptaaditya746/gift-eval-ctx) | Does knowing future events help time series forecasts? | Four transparent rules cut error by 38% on ten untouched sources (3,267 examples) when the hints are correct |
+| [**marin-speedrun**](https://github.com/guptaaditya746/marin-speedrun) | Can small runs predict which language model wins at a larger budget? | Scaling-law extrapolation on small byte-level models |
+| [**dcase-2026**](https://github.com/guptaaditya746/dcase-2026) | Audio anomaly detection: does our scorer match the official one? | Found that tie handling and partial AUC differ from the official tool |
+| [**ai-weather-quest**](https://github.com/guptaaditya746/ai-weather-quest) | Can we beat climatology for weather 3 to 4 weeks ahead? | Station-level check against climatology; the full grid task is next |
+
 ### Recent pushes
 
 <!-- RECENT:START -->
