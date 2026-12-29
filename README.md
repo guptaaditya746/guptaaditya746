@@ -61,11 +61,11 @@
 
 | Repository | Description | Last push (UTC) |
 | :-- | :-- | :-- |
-| [guptaaditya746](https://github.com/guptaaditya746/guptaaditya746) | — | 2026-12-28 |
-| [physics-through-ai-eyes](https://github.com/guptaaditya746/physics-through-ai-eyes) | Teaching AI to measure motion and size from video. | 2026-12-28 |
-| [vakra-agent](https://github.com/guptaaditya746/vakra-agent) | A tool-calling agent for IBM&#x27;s VAKRA benchmark (SemEval 2027 Task 11) that enforces tool rules in code | 2026-12-28 |
-| [reward-bench-study](https://github.com/guptaaditya746/reward-bench-study) | Do reward models prefer the better answer, or just the longer one? A study around RewardBench | 2026-12-28 |
-| [generalist-gaming-agent](https://github.com/guptaaditya746/generalist-gaming-agent) | Kaggle Generalist Gaming Agent — research notes and experiment plans | 2026-12-28 |
+| [guptaaditya746](https://github.com/guptaaditya746/guptaaditya746) | — | 2026-12-29 |
+| [reward-bench-study](https://github.com/guptaaditya746/reward-bench-study) | Do reward models prefer the better answer, or just the longer one? A study around RewardBench | 2026-12-29 |
+| [vakra-agent](https://github.com/guptaaditya746/vakra-agent) | A tool-calling agent for IBM&#x27;s VAKRA benchmark (SemEval 2027 Task 11) that enforces tool rules in code | 2026-12-29 |
+| [generalist-gaming-agent](https://github.com/guptaaditya746/generalist-gaming-agent) | Kaggle Generalist Gaming Agent — research notes and experiment plans | 2026-12-29 |
+| [aviation-overkill](https://github.com/guptaaditya746/aviation-overkill) | Kaggle-only monthly aviation forecasting research and chronological model tournament | 2026-12-29 |
 
 <!-- RECENT:END -->
 
