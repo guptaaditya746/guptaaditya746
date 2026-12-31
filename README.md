@@ -1,5 +1,7 @@
 # Aditya Kumar Gupta
 
+[Browse my starred repositories](STARRED.md)
+
 **AI Engineer | AI systems, model evaluation and data infrastructure**
 
 I build AI agents, retrieval systems and the APIs behind them. I investigate failures at the boundaries between data, models and the software that connects them.
